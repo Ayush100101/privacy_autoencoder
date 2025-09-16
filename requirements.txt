@@ -1,0 +1,6 @@
+tensorflow>=2.5.0
+scikit-learn
+matplotlib
+joblib
+numpy
+pandas
